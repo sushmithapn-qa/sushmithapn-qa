@@ -1,5 +1,4 @@
 ## Hi, I'm Sushmitha 👋
-
 Senior QA Automation Engineer with 8+ years of experience in API, UI, and integration testing across airline, e-commerce, and banking domains.  
 Experienced in building automation frameworks, validating distributed systems, and enabling CI/CD pipelines.
 
